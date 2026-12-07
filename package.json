@@ -1,0 +1,32 @@
+{
+  "name": "wonder-island-stem",
+  "version": "0.1.0",
+  "description": "Wonder Island: a story-based 3D STEM learning app for KG to Grade 2 (robotics, crafts, math, science)",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shibayanchatterjee/stem-learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/shibayanchatterjee/stem-learning/issues"
+  },
+  "homepage": "https://github.com/shibayanchatterjee/stem-learning#readme",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  },
+  "type": "module",
+  "private": true
+}
